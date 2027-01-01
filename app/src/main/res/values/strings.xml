@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ritik AI</string>
+    <string name="app_beta_badge">BETA v0.1</string>
+    <string name="hero_tagline_hi">सिर्फ code नहीं — पूरा software बनाता है, समझता है, test करता है और सुधारता है।</string>
+    <string name="hero_tagline_en">Not just writing code — it builds, understands, tests, and fixes complete software.</string>
+    <string name="firebase_notice_title_hi">AI फ़ीचर्स के लिए Firebase आवश्यक है</string>
+    <string name="firebase_notice_title_en">AI features require Firebase</string>
+    <string name="firebase_notice_body_hi">AI उत्तर अभी sample placeholder हैं। Local static scanner (Health, Dependencies, Build, Security) पूरी तरह live है।</string>
+    <string name="firebase_notice_body_en">AI responses are currently labeled samples. Local static scanner (Health, Dependencies, Build, Security) runs live on device.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_audit">Audit</string>
+    <string name="nav_agent">Agent</string>
+    <string name="nav_reports">Reports</string>
+    <string name="cd_hero_banner">Ritik AI architecture hero banner</string>
+    <string name="cd_agent_avatar">Ritik AI coding agent avatar</string>
+    <string name="cd_audit_illustration">Code health and security scan illustration</string>
+</resources>

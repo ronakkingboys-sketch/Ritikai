@@ -1,0 +1,6 @@
+{
+  "name": "Ritik AI",
+  "description": "AI Coding Agent that builds, understands, tests, and fixes software — inspecting project health, dependencies, build errors, and security issues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
